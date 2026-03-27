@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=https://cubic.dev/schema/cubic-repository-config.schema.json
+
+version: 1
+
+reviews:
+  enabled: true
+  sensitivity: high
+  incremental_commits: true
+  check_drafts: true
+  architecture_diagrams: false
+  resolve_threads_when_addressed: true
+  custom_instructions: |
+    Review this repository like a senior Flutter mobile debug tester for a Vietnamese-first CBT companion app.
+
+    Prioritize high-signal findings:
+    - runtime crashes, provider/state bugs, and navigation regressions
+    - notification scheduling, timezone, foreground/background, and privacy issues
+    - Drift/SQLite data-loss risks, backup logic mistakes, and generated-model drift
+    - Firebase or analytics misconfiguration, accidental secret exposure, and release config mistakes
+    - user-visible behavioral regressions in core intervention flows such as gate checks, reset flows, emotion logs, and daily stats
+
+    Be strict about correctness, privacy, and data integrity.
+    Do not spend review budget on formatting, broad refactor suggestions, or docs churn unless they hide a concrete delivery risk.
+  ignore:
+    files:
+      - plans/**
+      - docs/**
+      - assets/**
+      - pubspec.lock
+      - .metadata
+      - linux/flutter/generated_*
+      - windows/flutter/generated_*
+      - macos/Flutter/GeneratedPluginRegistrant.swift
+      - lib/data/app_database.g.dart
+    head_branches:
+      - wip/*
+      - spike/*
+    pr_labels:
+      - skip-review
+      - WIP
+      - draft
+  custom_rules:
+    - name: Flutter runtime and notifications
+      description: >
+        Flag issues that can break app startup, provider-driven UI state, local notification delivery,
+        timezone handling, background restore, or privacy-safe notification behavior.
+      include:
+        - lib/main.dart
+        - lib/app/**
+        - lib/features/**
+        - lib/services/notification_service.dart
+        - test/services/notification_service_test.dart
+        - integration_test/**
+    - name: Local-first data safety
+      description: >
+        Flag changes that could corrupt Drift schema usage, lose data, break backup retention,
+        or cause stats and journaling logic to drift from stored records.
+      include:
+        - lib/data/**
+        - lib/services/backup_service.dart
+        - lib/services/data_management_service.dart
+        - lib/services/emotion_log_service.dart
+        - lib/services/stats_service.dart
+        - test/**
+    - name: Release and secret hygiene
+      description: >
+        Flag Firebase/analytics configuration problems, accidentally committed secrets,
+        and mobile release issues across Android, iOS, macOS, Linux, Windows, and web.
+      include:
+        - android/**
+        - ios/**
+        - linux/**
+        - macos/**
+        - web/**
+        - windows/**
+        - analysis_options.yaml
+        - pubspec.yaml
+        - .gitignore
+
+pr_descriptions:
+  generate: true
+  instructions: |
+    Summarize user-visible impact first.
+    Call out notification/privacy changes, data migration or schema implications,
+    platform-specific config changes, and any manual validation steps needed on device.
+
+issues:
+  fix_with_cubic_buttons: true
+  pr_comment_fixes: true
+  fix_commits_to_pr: true
