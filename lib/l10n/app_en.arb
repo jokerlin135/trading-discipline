@@ -1,0 +1,183 @@
+{
+  "@@locale": "en",
+  "appTitle": "Trading Discipline",
+  "navHome": "Home",
+  "navPatterns": "Patterns",
+  "navLog": "Log",
+  "navSettings": "Settings",
+  "homeEyebrow": "Behavioral circuit breaker",
+  "homeTitle": "Stay disciplined before you tap Buy.",
+  "homeSubtitle": "{count} calm day(s) in a row.",
+  "@homeSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeBlockedTrades": "Blocked trades",
+  "homeResetCount": "FOMO resets",
+  "homeStreak": "Streak",
+  "followUpGateTitle": "Gate follow-up",
+  "followUpResetTitle": "Reset follow-up",
+  "followUpGateQuestion": "Did you enter a trade after that gate session?",
+  "followUpResetQuestion": "Did you still enter a trade after the reset?",
+  "answerNo": "No",
+  "answerYes": "Yes",
+  "followUpSaved": "Saved your answer.",
+  "followUpNotificationTitle": "Discipline check-in",
+  "followUpGateNotificationBody": "Quick check-in: did you take a trade after your gate?",
+  "followUpResetNotificationBody": "Quick check-in: did you still take the trade after resetting?",
+  "gateCardTitle": "Pre-Trade Gate",
+  "gateCardHint": "Open the gate before every trade to force one honest pause.",
+  "gateOpenButton": "Open the gate",
+  "gateTitle": "Pre-Trade Gate",
+  "gateSubtitle": "All five conditions must be true before you let yourself trade.",
+  "gateStopLoss": "I have a clear stop-loss.",
+  "gateRiskReward": "Risk/reward is at least 1:2.",
+  "gateNotRevenge": "This is NOT a revenge trade.",
+  "gateWaitedSetup": "I waited for the setup and I am not chasing.",
+  "gateAcceptLoss": "I accept losing this amount.",
+  "gateProgress": "Completed {count}/5 checks.",
+  "@gateProgress": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "gateUnlockButton": "Unlock gate",
+  "gateDismissButton": "Dismiss and stay honest",
+  "gateUnlockedMessage": "Gate unlocked. Keep the same discipline in the trade.",
+  "gateDismissedMessage": "Gate dismissed. The follow-up check is scheduled.",
+  "resetHeroTitle": "FOMO Reset",
+  "resetHeroBody": "Breathe, write down the impulse, then wait for the cooldown before acting.",
+  "resetHeroButton": "I am feeling FOMO",
+  "resetTitle": "FOMO Reset",
+  "resetSubtitle": "Slow the impulse down before it turns into a bad trade.",
+  "resetRestored": "Restored your reset flow after coming back.",
+  "resetIntroBody": "Start a one-minute breathing cycle, then answer three forcing questions before the cooldown begins.",
+  "resetStartButton": "Start breathing",
+  "resetQuestionCounter": "Question {current}/{total}",
+  "@resetQuestionCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "resetAnswerHint": "Write the shortest honest answer you can.",
+  "resetContinueButton": "Continue",
+  "resetBreathingPhase": "Breathe",
+  "resetQuestionPhase": "Reflect",
+  "resetCooldownPhase": "Cooldown",
+  "resetCompletedTitle": "Reset complete.",
+  "resetCompletedBody": "Leave the screen, do nothing for a moment, and answer the follow-up later.",
+  "resetRestartButton": "Start another reset",
+  "resetQuestionChasing": "What exactly am I chasing right now?",
+  "resetQuestionInvalid": "What would make this trade invalid?",
+  "resetQuestionMiss": "If I miss this trade, what actually happens?",
+  "resetCooldownBody": "Cooldown is active for {minutes} minute(s).",
+  "@resetCooldownBody": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "resetReducedMotionHint": "Reduced-motion mode is on.",
+  "onboardingTitle1": "You are not losing because you lack technique.",
+  "onboardingBody1": "Most new traders already know the setup. They still lose when emotion wins at the exact moment of entry.",
+  "onboardingTitle2": "The gate blocks impulsive trades before execution.",
+  "onboardingBody2": "You slow down, answer honestly, and create a record of what happened instead of trusting willpower.",
+  "onboardingTitle3": "Pick the time you usually trade.",
+  "onboardingBody3": "A private reminder arrives before your risky window so the discipline loop starts early.",
+  "onboardingTimeLabel": "Daily reminder time",
+  "onboardingNotificationsTitle": "Enable reminders",
+  "onboardingNotificationsBody": "Use generic lock-screen copy for privacy.",
+  "onboardingContinueButton": "Continue",
+  "onboardingFinishButton": "Start the app",
+  "onboardingPermissionDenied": "Notification permission was denied. You can turn it on later in Settings.",
+  "onboardingDisclaimerTitle": "Important disclaimer",
+  "onboardingDisclaimerBody": "This app supports behavior and emotional regulation only. It does not provide financial advice or trading signals.",
+  "dailyReminderTitle": "Discipline reminder",
+  "dailyReminderBody": "Take one honest pause before your next trade today.",
+  "logTitle": "Emotion Log",
+  "logSubtitle": "Capture what you felt before the story rewrites itself.",
+  "logEmotionSection": "How are you feeling?",
+  "logTriggerSection": "What triggered it?",
+  "logNoteHint": "Optional note about what you saw or thought.",
+  "logDidTrade": "I entered the trade anyway",
+  "logRegretSection": "How much do you regret it?",
+  "logSaveButton": "Save log",
+  "logRecentSection": "Recent logs",
+  "logEmptyState": "No emotion logs yet. Start with one honest entry.",
+  "logSaved": "Emotion log saved.",
+  "emotionFrustrated": "Frustrated",
+  "emotionAnxious": "Anxious",
+  "emotionGreedy": "Greedy",
+  "emotionCalm": "Calm",
+  "emotionAngry": "Angry",
+  "triggerTwitter": "Twitter/X",
+  "triggerPriceAlert": "Price alert",
+  "triggerLoss": "Recent loss",
+  "triggerBoredom": "Boredom",
+  "triggerNews": "Market news",
+  "triggerOther": "Other",
+  "patternsTitle": "Pattern Insights",
+  "patternsSubtitle": "Phase 1 keeps the review simple and brutally honest.",
+  "todayStatsTitle": "Today",
+  "statsGatesAttempted": "Gates attempted",
+  "statsGatesPassed": "Gates passed",
+  "statsFomoResets": "FOMO resets",
+  "statsTradesAfterReset": "Trades after reset",
+  "statsTopEmotion": "Top emotion",
+  "statsTopTrigger": "Top trigger",
+  "statsNoData": "Not enough data",
+  "patternProgressTitle": "Pattern engine warm-up",
+  "patternProgressBody": "{current}/{target} data points collected this week.",
+  "@patternProgressBody": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "patternProgressHint": "Once you collect 7+ data points, weekly pattern review becomes worth reading.",
+  "settingsTitle": "Settings",
+  "settingsSubtitle": "Tune the reminder rhythm and cooldown length without breaking privacy.",
+  "settingsNotificationsTitle": "Notifications",
+  "settingsNotificationsBody": "Use daily reminders and later follow-up prompts.",
+  "settingsReminderTimeTitle": "Reminder time",
+  "settingsNoReminder": "No reminder scheduled",
+  "settingsCooldownTitle": "Cooldown duration",
+  "settingsCooldownBody": "Default is 1 minute. You can extend it to 5 minutes if you need more friction.",
+  "settingsQuietHoursHint": "Notifications are limited to 07:00-23:00 local time.",
+  "settingsDataTitle": "Your data",
+  "settingsExportTitle": "Export data",
+  "settingsExportBody": "Create a JSON export of your local logs and sessions.",
+  "settingsExportShareText": "Trading Discipline export",
+  "settingsExportSuccess": "Export file prepared.",
+  "settingsDeleteTitle": "Delete all local data",
+  "settingsDeleteBody": "Wipe sessions, logs, reminders, and local backups from this device.",
+  "settingsDeleteConfirmTitle": "Delete all local data?",
+  "settingsDeleteConfirmBody": "This action cannot be undone. The app will reset to first-launch state.",
+  "settingsDeleteConfirmAction": "Delete everything",
+  "settingsDeleteSuccess": "All local data was deleted.",
+  "settingsLegalTitle": "Legal disclaimer",
+  "settingsLegalBody": "Trading Discipline is a behavioral support tool. It does not recommend assets, entries, exits, leverage, or position sizes.",
+  "cooldownMinutes": "{minutes} minute(s)",
+  "@cooldownMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  }
+}

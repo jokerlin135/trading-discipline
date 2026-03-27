@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trading Discipline Companion - Wireframe</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, system-ui, sans-serif; background: #f5f5f5; padding: 20px; }
+  .phones { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; }
+  .phone {
+    width: 320px; height: 640px; background: #1a1a2e; border-radius: 32px;
+    border: 2px solid #888; overflow: hidden; position: relative;
+    padding: 40px 16px 24px;
+  }
+  .phone-label {
+    text-align: center; margin-top: 8px; font-size: 13px; color: #666;
+    font-style: italic;
+  }
+  .status-bar { position: absolute; top: 12px; left: 0; right: 0; text-align: center; color: #555; font-size: 11px; }
+
+  /* Screen 1: Home / Pre-Trade Gate */
+  .home-header { color: #e0e0e0; font-size: 14px; text-align: center; margin-bottom: 12px; opacity: 0.6; }
+  .home-title { color: #fff; font-size: 22px; font-weight: 700; text-align: center; margin-bottom: 4px; }
+  .home-subtitle { color: #aaa; font-size: 13px; text-align: center; margin-bottom: 20px; }
+  .gate-card {
+    background: #16213e; border: 1px solid #333; border-radius: 16px;
+    padding: 16px; margin-bottom: 12px;
+  }
+  .gate-title { color: #e94560; font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+  .gate-item {
+    display: flex; align-items: center; gap: 10px; padding: 8px 0;
+    border-bottom: 1px solid #222; color: #ccc; font-size: 13px;
+  }
+  .gate-item:last-child { border-bottom: none; }
+  .checkbox { width: 20px; height: 20px; border: 2px solid #e94560; border-radius: 4px; flex-shrink: 0; }
+  .checkbox.checked { background: #e94560; position: relative; }
+  .checkbox.checked::after { content: "✓"; color: white; font-size: 14px; position: absolute; top: -1px; left: 3px; }
+  .gate-status { text-align: center; color: #e94560; font-size: 12px; margin-top: 10px; font-weight: 600; }
+  .stats-row { display: flex; gap: 8px; margin-bottom: 12px; }
+  .stat-card {
+    flex: 1; background: #16213e; border: 1px solid #333; border-radius: 12px;
+    padding: 10px; text-align: center;
+  }
+  .stat-num { color: #e94560; font-size: 20px; font-weight: 700; }
+  .stat-label { color: #888; font-size: 10px; margin-top: 2px; }
+  .fomo-btn {
+    width: 100%; padding: 14px; background: linear-gradient(135deg, #e94560, #c23152);
+    border: none; border-radius: 12px; color: white; font-size: 15px;
+    font-weight: 600; cursor: pointer; margin-top: 8px;
+  }
+  .nav-bar {
+    position: absolute; bottom: 0; left: 0; right: 0; height: 56px;
+    background: #0f0f23; border-top: 1px solid #222; display: flex;
+    justify-content: space-around; align-items: center; padding: 0 20px;
+  }
+  .nav-item { color: #555; font-size: 10px; text-align: center; }
+  .nav-item.active { color: #e94560; }
+  .nav-icon { font-size: 18px; margin-bottom: 2px; }
+
+  /* Screen 2: FOMO Reset */
+  .reset-circle {
+    width: 180px; height: 180px; border-radius: 50%; border: 3px solid #e94560;
+    margin: 20px auto; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; position: relative;
+  }
+  .reset-timer { color: #fff; font-size: 42px; font-weight: 300; }
+  .reset-phase { color: #e94560; font-size: 13px; margin-top: 4px; }
+  .reset-prompt {
+    background: #16213e; border-left: 3px solid #e94560; border-radius: 0 8px 8px 0;
+    padding: 12px 14px; margin: 12px 0; color: #ccc; font-size: 13px;
+    line-height: 1.5;
+  }
+  .prompt-label { color: #e94560; font-size: 11px; font-weight: 600; margin-bottom: 4px; }
+
+  /* Screen 3: Emotion Log + Pattern */
+  .emotion-grid { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 16px 0; }
+  .emotion-btn {
+    width: 56px; height: 56px; border-radius: 12px; border: 2px solid #333;
+    background: #16213e; display: flex; align-items: center; justify-content: center;
+    font-size: 24px; cursor: pointer;
+  }
+  .emotion-btn.selected { border-color: #e94560; background: #1a1a3e; }
+  .pattern-card {
+    background: #16213e; border: 1px solid #e94560; border-radius: 12px;
+    padding: 14px; margin: 12px 0;
+  }
+  .pattern-icon { font-size: 16px; }
+  .pattern-title { color: #e94560; font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+  .pattern-text { color: #aaa; font-size: 12px; line-height: 1.5; }
+  .pattern-stat { color: #fff; font-size: 11px; margin-top: 8px; }
+  .insight-badge {
+    display: inline-block; background: #e94560; color: white; font-size: 10px;
+    padding: 2px 8px; border-radius: 10px; font-weight: 600; margin-bottom: 8px;
+  }
+  .log-section-title { color: #888; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin: 14px 0 8px; }
+</style>
+</head>
+<body>
+<div class="phones">
+
+  <!-- SCREEN 1: Home + Pre-Trade Gate -->
+  <div>
+  <div class="phone">
+    <div class="status-bar">9:41 AM · NYSE Pre-Market</div>
+    <div class="home-header">🔴 Market opens in 47 min</div>
+    <div class="home-title">Stay Disciplined</div>
+    <div class="home-subtitle">3 ngày liên tiếp không FOMO trade</div>
+
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-num">7</div>
+        <div class="stat-label">Lệnh bị chặn</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">12</div>
+        <div class="stat-label">FOMO Resets</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">3🔥</div>
+        <div class="stat-label">Streak</div>
+      </div>
+    </div>
+
+    <div class="gate-card">
+      <div class="gate-title">⛔ PRE-TRADE GATE</div>
+      <div class="gate-item"><div class="checkbox checked"></div> Tôi có stop-loss rõ ràng</div>
+      <div class="gate-item"><div class="checkbox checked"></div> Risk/reward ≥ 1:2</div>
+      <div class="gate-item"><div class="checkbox"></div> Đây KHÔNG phải revenge trade</div>
+      <div class="gate-item"><div class="checkbox"></div> Tôi đã đợi setup, không chase</div>
+      <div class="gate-item"><div class="checkbox"></div> Tôi chấp nhận mất số tiền này</div>
+      <div class="gate-status">🔒 Hoàn thành 2/5 — Gate chưa mở</div>
+    </div>
+
+    <button class="fomo-btn">🚨 I'm Feeling FOMO</button>
+
+    <div class="nav-bar">
+      <div class="nav-item active"><div class="nav-icon">🏠</div>Home</div>
+      <div class="nav-item"><div class="nav-icon">📊</div>Patterns</div>
+      <div class="nav-item"><div class="nav-icon">😤</div>Log</div>
+      <div class="nav-item"><div class="nav-icon">⚙️</div>Settings</div>
+    </div>
+  </div>
+  <div class="phone-label">Screen 1: Home — Pre-Trade Gate + Stats</div>
+  </div>
+
+  <!-- SCREEN 2: FOMO Reset Flow -->
+  <div>
+  <div class="phone">
+    <div class="status-bar">9:43 AM · FOMO Reset Active</div>
+    <div class="home-title" style="font-size:18px; margin-bottom: 4px;">🧘 FOMO Reset</div>
+    <div class="home-subtitle">Hít thở. Suy nghĩ. Quyết định.</div>
+
+    <div class="reset-circle">
+      <div class="reset-timer">0:47</div>
+      <div class="reset-phase">HÍT VÀO...</div>
+    </div>
+
+    <div class="reset-prompt">
+      <div class="prompt-label">CÂU HỎI 1/3</div>
+      Tôi đang đuổi theo cái gì?<br>
+      <span style="color:#666; font-size:11px;">Viết ngắn gọn, thật với chính mình</span>
+    </div>
+
+    <div class="reset-prompt">
+      <div class="prompt-label">CÂU HỎI 2/3</div>
+      Điều gì sẽ khiến trade này invalid?
+    </div>
+
+    <div class="reset-prompt" style="opacity: 0.4;">
+      <div class="prompt-label">CÂU HỎI 3/3</div>
+      Nếu miss trade này, chuyện gì xảy ra?
+    </div>
+
+    <div style="text-align:center; margin-top: 14px;">
+      <span style="color:#888; font-size:12px;">Cooldown 2:00 trước khi có thể vào lệnh</span>
+    </div>
+
+    <div class="nav-bar">
+      <div class="nav-item"><div class="nav-icon">🏠</div>Home</div>
+      <div class="nav-item"><div class="nav-icon">📊</div>Patterns</div>
+      <div class="nav-item"><div class="nav-icon">😤</div>Log</div>
+      <div class="nav-item"><div class="nav-icon">⚙️</div>Settings</div>
+    </div>
+  </div>
+  <div class="phone-label">Screen 2: FOMO Reset — Breathing + Forcing Questions</div>
+  </div>
+
+  <!-- SCREEN 3: Emotion Log + Pattern Insight -->
+  <div>
+  <div class="phone">
+    <div class="status-bar">4:15 PM · Post-Market</div>
+    <div class="home-title" style="font-size:18px; margin-bottom: 4px;">📊 Pattern Insights</div>
+    <div class="home-subtitle">Tuần này</div>
+
+    <div class="pattern-card">
+      <div class="insight-badge">⚡ PATTERN DETECTED</div>
+      <div class="pattern-title">Bạn FOMO sau khi đọc Twitter</div>
+      <div class="pattern-text">5/7 lần bạn kích hoạt FOMO Reset xảy ra trong vòng 10 phút sau khi mở Twitter. Thử tắt Twitter trước giờ trade.</div>
+      <div class="pattern-stat">📈 Confidence: 71% · Dựa trên 14 data points</div>
+    </div>
+
+    <div class="log-section-title">Emotion Log hôm nay</div>
+    <div class="emotion-grid">
+      <div class="emotion-btn selected">😤</div>
+      <div class="emotion-btn">😰</div>
+      <div class="emotion-btn">🤑</div>
+      <div class="emotion-btn">😌</div>
+      <div class="emotion-btn">😡</div>
+    </div>
+
+    <div class="pattern-card" style="border-color: #333;">
+      <div class="pattern-title" style="color: #fff;">Daily Review</div>
+      <div style="display:flex; justify-content:space-between; margin-top: 8px;">
+        <div style="text-align:center;"><div style="color:#e94560; font-size:24px; font-weight:700;">2</div><div style="color:#888; font-size:10px;">Gates passed</div></div>
+        <div style="text-align:center;"><div style="color:#e94560; font-size:24px; font-weight:700;">1</div><div style="color:#888; font-size:10px;">FOMO blocked</div></div>
+        <div style="text-align:center;"><div style="color:#e94560; font-size:24px; font-weight:700;">😤</div><div style="color:#888; font-size:10px;">Top trigger</div></div>
+      </div>
+    </div>
+
+    <div class="pattern-card" style="border-color: #333; background: #1a1a3e;">
+      <div style="text-align:center;">
+        <div style="color:#888; font-size:11px;">🔒 PREMIUM</div>
+        <div style="color:#fff; font-size:13px; margin-top:4px;">Weekly Pattern Report</div>
+        <div style="color:#666; font-size:11px; margin-top:4px;">Phân tích sâu trigger, thời gian, và hành vi</div>
+      </div>
+    </div>
+
+    <div class="nav-bar">
+      <div class="nav-item"><div class="nav-icon">🏠</div>Home</div>
+      <div class="nav-item active"><div class="nav-icon">📊</div>Patterns</div>
+      <div class="nav-item"><div class="nav-icon">😤</div>Log</div>
+      <div class="nav-item"><div class="nav-icon">⚙️</div>Settings</div>
+    </div>
+  </div>
+  <div class="phone-label">Screen 3: Pattern Insights + Emotion Log + Premium Gate</div>
+  </div>
+
+</div>
+</body>
+</html>

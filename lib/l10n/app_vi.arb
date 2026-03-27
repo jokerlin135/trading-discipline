@@ -1,0 +1,183 @@
+{
+  "@@locale": "vi",
+  "appTitle": "Trading Discipline",
+  "navHome": "Trang chủ",
+  "navPatterns": "Mẫu",
+  "navLog": "Nhật ký",
+  "navSettings": "Cài đặt",
+  "homeEyebrow": "Circuit breaker cho trader",
+  "homeTitle": "Giữ kỷ luật trước khi bấm Buy.",
+  "homeSubtitle": "{count} ngày liên tiếp không trade bốc đồng.",
+  "@homeSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeBlockedTrades": "Lệnh bị chặn",
+  "homeResetCount": "FOMO Reset",
+  "homeStreak": "Streak",
+  "followUpGateTitle": "Theo dõi sau Gate",
+  "followUpResetTitle": "Theo dõi sau Reset",
+  "followUpGateQuestion": "Sau Gate vừa rồi, bạn có vào lệnh không?",
+  "followUpResetQuestion": "Sau FOMO Reset vừa rồi, bạn vẫn vào lệnh chứ?",
+  "answerNo": "Không",
+  "answerYes": "Có",
+  "followUpSaved": "Đã lưu câu trả lời.",
+  "followUpNotificationTitle": "Nhắc nhở kỷ luật",
+  "followUpGateNotificationBody": "Check nhanh: sau Gate vừa rồi bạn có vào lệnh không?",
+  "followUpResetNotificationBody": "Check nhanh: sau khi Reset xong bạn vẫn vào lệnh chứ?",
+  "gateCardTitle": "Pre-Trade Gate",
+  "gateCardHint": "Mở Gate trước mọi lệnh để buộc bản thân dừng lại một nhịp thật sự.",
+  "gateOpenButton": "Mở Gate",
+  "gateTitle": "Pre-Trade Gate",
+  "gateSubtitle": "Cả 5 điều kiện phải đúng trước khi bạn cho phép mình vào lệnh.",
+  "gateStopLoss": "Tôi có stop-loss rõ ràng.",
+  "gateRiskReward": "Risk/reward tối thiểu là 1:2.",
+  "gateNotRevenge": "Đây KHÔNG phải revenge trade.",
+  "gateWaitedSetup": "Tôi đã đợi setup và không chase.",
+  "gateAcceptLoss": "Tôi chấp nhận mất số tiền này.",
+  "gateProgress": "Đã hoàn thành {count}/5 điều kiện.",
+  "@gateProgress": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "gateUnlockButton": "Mở khoá Gate",
+  "gateDismissButton": "Bỏ qua nhưng phải trung thực",
+  "gateUnlockedMessage": "Gate đã mở. Giữ nguyên kỷ luật khi vào lệnh.",
+  "gateDismissedMessage": "Đã bỏ qua Gate. App sẽ nhắc bạn follow-up sau.",
+  "resetHeroTitle": "FOMO Reset",
+  "resetHeroBody": "Hít thở, viết ra xung động, rồi chờ cooldown trước khi hành động.",
+  "resetHeroButton": "Tôi đang FOMO",
+  "resetTitle": "FOMO Reset",
+  "resetSubtitle": "Làm chậm cơn xung động trước khi nó biến thành một lệnh tệ.",
+  "resetRestored": "Đã khôi phục phiên Reset khi bạn quay lại app.",
+  "resetIntroBody": "Bắt đầu 1 phút hít thở, sau đó trả lời 3 câu hỏi cưỡng bức trước khi cooldown chạy.",
+  "resetStartButton": "Bắt đầu hít thở",
+  "resetQuestionCounter": "Câu hỏi {current}/{total}",
+  "@resetQuestionCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "resetAnswerHint": "Viết câu trả lời ngắn nhất nhưng thật nhất.",
+  "resetContinueButton": "Tiếp tục",
+  "resetBreathingPhase": "Hít thở",
+  "resetQuestionPhase": "Soi lại",
+  "resetCooldownPhase": "Cooldown",
+  "resetCompletedTitle": "Bạn đã hoàn tất Reset.",
+  "resetCompletedBody": "Rời màn hình này đi, đừng làm gì thêm một lúc, rồi trả lời follow-up khi app hỏi lại.",
+  "resetRestartButton": "Bắt đầu lại một Reset mới",
+  "resetQuestionChasing": "Tôi đang đuổi theo cái gì ngay lúc này?",
+  "resetQuestionInvalid": "Điều gì sẽ khiến trade này invalid?",
+  "resetQuestionMiss": "Nếu miss trade này thì thực sự có chuyện gì xảy ra?",
+  "resetCooldownBody": "Cooldown đang chạy trong {minutes} phút.",
+  "@resetCooldownBody": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "resetReducedMotionHint": "Chế độ giảm chuyển động đang bật.",
+  "onboardingTitle1": "Bạn mất tiền không phải vì thiếu kỹ thuật.",
+  "onboardingBody1": "Phần lớn trader mới đã biết setup. Họ vẫn thua vì cảm xúc thắng ở đúng thời điểm bấm lệnh.",
+  "onboardingTitle2": "Gate chặn lệnh bốc đồng trước khi nó xảy ra.",
+  "onboardingBody2": "Bạn dừng lại, trả lời thật, và để lại dữ liệu thay vì tin vào ý chí nhất thời.",
+  "onboardingTitle3": "Chọn giờ bạn hay trade.",
+  "onboardingBody3": "Một nhắc nhở riêng tư sẽ tới trước khung giờ rủi ro để vòng kỷ luật bắt đầu sớm hơn.",
+  "onboardingTimeLabel": "Giờ nhắc mỗi ngày",
+  "onboardingNotificationsTitle": "Bật nhắc nhở",
+  "onboardingNotificationsBody": "Thông báo trên lock screen dùng nội dung chung để giữ riêng tư.",
+  "onboardingContinueButton": "Tiếp tục",
+  "onboardingFinishButton": "Vào app",
+  "onboardingPermissionDenied": "Bạn đã từ chối quyền thông báo. Có thể bật lại sau trong Cài đặt.",
+  "onboardingDisclaimerTitle": "Lưu ý quan trọng",
+  "onboardingDisclaimerBody": "App này chỉ hỗ trợ hành vi và điều tiết cảm xúc. Nó không đưa ra lời khuyên tài chính hay tín hiệu giao dịch.",
+  "dailyReminderTitle": "Nhắc nhở kỷ luật",
+  "dailyReminderBody": "Hãy dừng lại một nhịp thật sự trước lệnh tiếp theo hôm nay.",
+  "logTitle": "Nhật ký cảm xúc",
+  "logSubtitle": "Ghi lại cảm xúc trước khi bộ não kịp viết lại câu chuyện.",
+  "logEmotionSection": "Bạn đang cảm thấy gì?",
+  "logTriggerSection": "Trigger là gì?",
+  "logNoteHint": "Ghi chú tuỳ chọn về điều bạn vừa thấy hoặc nghĩ.",
+  "logDidTrade": "Tôi vẫn vào lệnh",
+  "logRegretSection": "Bạn hối tiếc mức nào?",
+  "logSaveButton": "Lưu log",
+  "logRecentSection": "Log gần đây",
+  "logEmptyState": "Chưa có emotion log nào. Bắt đầu bằng một entry thật lòng.",
+  "logSaved": "Đã lưu emotion log.",
+  "emotionFrustrated": "Bực bội",
+  "emotionAnxious": "Lo lắng",
+  "emotionGreedy": "Tham lam",
+  "emotionCalm": "Bình tĩnh",
+  "emotionAngry": "Tức giận",
+  "triggerTwitter": "Twitter/X",
+  "triggerPriceAlert": "Cảnh báo giá",
+  "triggerLoss": "Vừa thua lệnh",
+  "triggerBoredom": "Buồn chán",
+  "triggerNews": "Tin tức thị trường",
+  "triggerOther": "Khác",
+  "patternsTitle": "Mẫu hành vi",
+  "patternsSubtitle": "Phase 1 giữ phần review đơn giản nhưng đủ trung thực.",
+  "todayStatsTitle": "Hôm nay",
+  "statsGatesAttempted": "Số lần mở Gate",
+  "statsGatesPassed": "Số lần qua Gate",
+  "statsFomoResets": "Số lần Reset",
+  "statsTradesAfterReset": "Vẫn vào lệnh sau Reset",
+  "statsTopEmotion": "Cảm xúc nổi bật",
+  "statsTopTrigger": "Trigger nổi bật",
+  "statsNoData": "Chưa đủ dữ liệu",
+  "patternProgressTitle": "Pattern engine đang warm-up",
+  "patternProgressBody": "Tuần này đã có {current}/{target} data point.",
+  "@patternProgressBody": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "patternProgressHint": "Khi có từ 7 data point trở lên, weekly review mới đủ đáng tin để đọc.",
+  "settingsTitle": "Cài đặt",
+  "settingsSubtitle": "Tinh chỉnh nhịp nhắc nhở và thời lượng cooldown mà vẫn giữ riêng tư.",
+  "settingsNotificationsTitle": "Thông báo",
+  "settingsNotificationsBody": "Dùng cho nhắc nhở mỗi ngày và follow-up sau phiên trade.",
+  "settingsReminderTimeTitle": "Giờ nhắc",
+  "settingsNoReminder": "Chưa lên lịch nhắc",
+  "settingsCooldownTitle": "Thời lượng cooldown",
+  "settingsCooldownBody": "Mặc định là 1 phút. Bạn có thể tăng tối đa 5 phút nếu cần thêm ma sát.",
+  "settingsQuietHoursHint": "Thông báo chỉ hoạt động từ 07:00 đến 23:00 theo giờ địa phương.",
+  "settingsDataTitle": "Dữ liệu của bạn",
+  "settingsExportTitle": "Xuất dữ liệu",
+  "settingsExportBody": "Tạo file JSON chứa log và session đang lưu cục bộ.",
+  "settingsExportShareText": "Bản xuất dữ liệu Trading Discipline",
+  "settingsExportSuccess": "Đã chuẩn bị file xuất dữ liệu.",
+  "settingsDeleteTitle": "Xoá toàn bộ dữ liệu local",
+  "settingsDeleteBody": "Xoá session, log, nhắc nhở và backup local trên thiết bị này.",
+  "settingsDeleteConfirmTitle": "Xoá toàn bộ dữ liệu local?",
+  "settingsDeleteConfirmBody": "Thao tác này không thể hoàn tác. App sẽ trở về trạng thái mở lần đầu.",
+  "settingsDeleteConfirmAction": "Xoá tất cả",
+  "settingsDeleteSuccess": "Đã xoá toàn bộ dữ liệu local.",
+  "settingsLegalTitle": "Tuyên bố pháp lý",
+  "settingsLegalBody": "Trading Discipline là công cụ hỗ trợ hành vi. App không khuyến nghị tài sản, điểm vào lệnh, điểm thoát, đòn bẩy hay khối lượng vị thế.",
+  "cooldownMinutes": "{minutes} phút",
+  "@cooldownMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  }
+}
