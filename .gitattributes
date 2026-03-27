@@ -1,0 +1,8 @@
+plans/** linguist-generated=true
+docs/wireframes/** linguist-generated=true
+docs/review-summary-*.md linguist-generated=true
+pubspec.lock linguist-generated=true
+lib/data/app_database.g.dart linguist-generated=true
+linux/flutter/generated_* linguist-generated=true
+windows/flutter/generated_* linguist-generated=true
+macos/Flutter/GeneratedPluginRegistrant.swift linguist-generated=true
